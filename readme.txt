@@ -2,7 +2,7 @@
 Contributors:      The WordPress Contributors
 Tags:              block
 Tested up to:      6.1
-Stable tag:        0.1.0
+Stable tag:        1.0.0
 License:           GPL-2.0-or-later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -44,6 +44,10 @@ directory take precedence. For example, `/assets/screenshot-1.png` would win ove
 2. This is the second screen shot
 
 == Changelog ==
+
+= 1.0.0 =
+* Added settings for text before and after the year (the site title by default) and an optional link, such as Privacy Policy.
+* The block is now rendered on the server and wrapped in a div. See CHANGELOG.md for details.
 
 = 0.1.0 =
 * Release

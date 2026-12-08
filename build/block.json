@@ -2,20 +2,45 @@
   "$schema": "https://schemas.wp.org/trunk/block.json",
   "apiVersion": 3,
   "name": "create-block/copyright-date-block",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "title": "Copyright Date Block",
   "category": "widgets",
   "description": "Display your site’s copyright date.",
   "example": {},
   "attributes": {
-    "fallbackCurrentYear": {
-      "type": "string"
+    "prefixText": {
+      "type": "string",
+      "default": ""
     },
     "showStartingYear": {
       "type": "boolean"
     },
     "startingYear": {
       "type": "string"
+    },
+    "showSuffix": {
+      "type": "boolean",
+      "default": true
+    },
+    "suffixText": {
+      "type": "string",
+      "default": ""
+    },
+    "linkUrl": {
+      "type": "string",
+      "default": ""
+    },
+    "linkText": {
+      "type": "string",
+      "default": ""
+    },
+    "linkTarget": {
+      "type": "string",
+      "enum": [
+        "_self",
+        "_blank"
+      ],
+      "default": "_self"
     }
   },
   "supports": {
